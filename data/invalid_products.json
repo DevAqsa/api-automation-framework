@@ -1,0 +1,9 @@
+[
+  {"id": "zero-price", "overrides": {"price": 0}, "detail": "price must be a number greater than 0"},
+  {"id": "negative-price", "overrides": {"price": -5}, "detail": "price must be a number greater than 0"},
+  {"id": "string-price", "overrides": {"price": "10"}, "detail": "price must be a number greater than 0"},
+  {"id": "negative-stock", "overrides": {"stock": -1}, "detail": "stock must be an integer >= 0"},
+  {"id": "float-stock", "overrides": {"stock": 1.5}, "detail": "stock must be an integer >= 0"},
+  {"id": "bad-category", "overrides": {"category": "food"}, "detail": "category must be one of ['books', 'electronics', 'home', 'toys']"},
+  {"id": "empty-name", "overrides": {"name": ""}, "detail": "name must be a non-empty string"}
+]

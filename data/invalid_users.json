@@ -1,0 +1,58 @@
+[
+  {
+    "id": "missing-name",
+    "payload": {
+      "email": "no.name@example.com"
+    },
+    "detail": "name is required"
+  },
+  {
+    "id": "missing-email",
+    "payload": {
+      "name": "No Email"
+    },
+    "detail": "email is required"
+  },
+  {
+    "id": "blank-name",
+    "payload": {
+      "name": "   ",
+      "email": "blank@example.com"
+    },
+    "detail": "name must be a non-empty string"
+  },
+  {
+    "id": "bad-email",
+    "payload": {
+      "name": "Bad Email",
+      "email": "not-an-email"
+    },
+    "detail": "email must be a valid email address"
+  },
+  {
+    "id": "email-number",
+    "payload": {
+      "name": "Num Email",
+      "email": 12345
+    },
+    "detail": "email must be a valid email address"
+  },
+  {
+    "id": "bad-role",
+    "payload": {
+      "name": "Bad Role",
+      "email": "role@example.com",
+      "role": "superuser"
+    },
+    "detail": "role must be one of ['admin', 'customer']"
+  },
+  {
+    "id": "unknown-field",
+    "payload": {
+      "name": "Extra",
+      "email": "extra@example.com",
+      "age": 30
+    },
+    "detail": "unknown fields: age"
+  }
+]

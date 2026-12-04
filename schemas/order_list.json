@@ -1,0 +1,12 @@
+{
+  "title": "Paged order list",
+  "type": "object",
+  "required": ["data", "page", "limit", "total"],
+  "properties": {
+    "data": {"type": "array", "items": {"$ref": "order.json"}},
+    "page": {"type": "integer", "minimum": 1},
+    "limit": {"type": "integer", "minimum": 1},
+    "total": {"type": "integer", "minimum": 0}
+  },
+  "additionalProperties": false
+}

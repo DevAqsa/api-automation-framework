@@ -1,0 +1,22 @@
+{
+  "local": {
+    "base_url": "http://127.0.0.1:{port}",
+    "start_mock_server": true,
+    "timeout": 10,
+    "retries": 2,
+    "verify_ssl": true,
+    "username": "admin",
+    "password": "admin123",
+    "sla_ms": 1000
+  },
+  "staging": {
+    "base_url": "https://staging.example.com/api",
+    "start_mock_server": false,
+    "timeout": 15,
+    "retries": 3,
+    "verify_ssl": true,
+    "username": "",
+    "password": "",
+    "sla_ms": 2000
+  }
+}

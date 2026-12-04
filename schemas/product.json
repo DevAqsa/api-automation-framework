@@ -1,0 +1,14 @@
+{
+  "title": "Product",
+  "type": "object",
+  "required": ["id", "name", "price", "category", "stock", "created_at"],
+  "properties": {
+    "id": {"type": "integer", "minimum": 1},
+    "name": {"type": "string", "minLength": 1},
+    "price": {"type": "number", "exclusiveMinimum": 0},
+    "category": {"enum": ["books", "electronics", "home", "toys"]},
+    "stock": {"type": "integer", "minimum": 0},
+    "created_at": {"type": "string", "format": "date-time"}
+  },
+  "additionalProperties": false
+}

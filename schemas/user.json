@@ -1,0 +1,13 @@
+{
+  "title": "User",
+  "type": "object",
+  "required": ["id", "name", "email", "role", "created_at"],
+  "properties": {
+    "id": {"type": "integer", "minimum": 1},
+    "name": {"type": "string", "minLength": 1},
+    "email": {"type": "string", "format": "email"},
+    "role": {"enum": ["admin", "customer"]},
+    "created_at": {"type": "string", "format": "date-time"}
+  },
+  "additionalProperties": false
+}

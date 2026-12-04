@@ -1,0 +1,11 @@
+{
+  "title": "Health check",
+  "type": "object",
+  "required": ["status", "version", "uptime_seconds"],
+  "properties": {
+    "status": {"const": "ok"},
+    "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "uptime_seconds": {"type": "number", "minimum": 0}
+  },
+  "additionalProperties": false
+}
