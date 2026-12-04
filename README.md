@@ -1,5 +1,7 @@
 # API Automation Framework
 
+[![API tests](https://github.com/DevAqsa/api-automation-framework/actions/workflows/api-tests.yml/badge.svg)](https://github.com/DevAqsa/api-automation-framework/actions/workflows/api-tests.yml)
+
 A Python + pytest framework for automated REST API testing. It ships with a complete
 test suite (112 tests) and a bundled demo **Shop API**, so it runs out of the box —
 offline and in CI — and can be pointed at any real environment with one variable.
